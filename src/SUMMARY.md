@@ -1,0 +1,20 @@
+# Summary
+
+[Arduino Full Notes](ch01-00-arduino-intro.md)
+
+- [Introduction to Arduino](ch01-00-arduino-intro.md)
+- [TinkerCad Setup Guide](ch01-01-tinkercad-setup.md)
+- [Program Structure & Syntax](ch02-00-program-structure.md)
+- [Variables & Data Types](ch02-01-variables.md)
+- [Control Flow](ch02-02-control-flow.md)
+- [Digital Output](ch03-00-digital-output.md)
+- [Digital Input](ch03-01-digital-input.md)
+- [Analog Input](ch03-02-analog-input.md)
+- [PWM Output](ch03-03-pwm-output.md)
+- [Buzzer & Servo Motor](ch04-00-buzzer-servo.md)
+- [Ultrasonic Sensor](ch04-01-ultrasonic.md)
+- [Temperature Sensor](ch04-02-temperature.md)
+- [Project: Night Lamp](ch05-00-project-night-lamp.md)
+- [Project: Distance Alarm](ch05-01-project-distance-alarm.md)
+- [Project: Traffic Light](ch05-02-project-traffic-light.md)
+- [Project: Thermometer](ch05-03-project-thermometer.md)

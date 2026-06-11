@@ -11,8 +11,8 @@ build-dir = "book"
 
 [output.html]
 default-theme = "navy"
-git-repository-url = "https://github.com/nomancsediu/arduino-book"
-edit-url-template = "https://github.com/nomancsediu/arduino-book/edit/main/{path}"
+git-repository-url = "https://github.com/nomancsediu/Arduino-Tinkercad"
+edit-url-template = "https://github.com/nomancsediu/Arduino-Tinkercad/edit/main/{path}"
 
 [output.html.print]
 enable = true
