@@ -1,0 +1,18 @@
+[book]
+title = "Arduino Full Notes"
+authors = ["Noman CSE"]
+description = "A complete hands-on guide to learning Arduino using TinkerCad simulator"
+language = "en"
+multilingual = false
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "navy"
+git-repository-url = "https://github.com/nomancsediu/arduino-book"
+edit-url-template = "https://github.com/nomancsediu/arduino-book/edit/main/{path}"
+
+[output.html.print]
+enable = true
